@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.2](https://github.com/verana-labs/playground/compare/verana-playground-v0.5.1...verana-playground-v0.5.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* [Demos] create the cast connection invitations through the vs-agent admin API ([#363](https://github.com/verana-labs/playground/issues/363)) ([42ba3fa](https://github.com/verana-labs/playground/commit/42ba3fad204a8d9c5daaf244d3ea709db30c7bf3))
+* center the initials in the cast logos without dominant-baseline ([#336](https://github.com/verana-labs/playground/issues/336)) ([04092bb](https://github.com/verana-labs/playground/commit/04092bb1aa5aff721a3cc63b835eb8745f6c6c10))
+
 ## [0.5.1](https://github.com/verana-labs/playground/compare/verana-playground-v0.5.0...verana-playground-v0.5.1) (2026-11-17)
 
 

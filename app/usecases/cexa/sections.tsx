@@ -289,7 +289,7 @@ export function Section2() {
                 <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-50 text-xs font-bold text-violet-700">
                   {ri + 1}
                 </span>
-                <span className="pt-0.5">{r}</span>
+                <span className="min-w-0 pt-0.5 wrap-anywhere">{r}</span>
               </li>
             ))}
           </ol>
@@ -383,7 +383,7 @@ export function Section3() {
             <div key={need.id} className="contents">
               <a
                 href={`#${need.id}`}
-                className="group flex min-w-[76px] flex-col items-center gap-1.5"
+                className="group flex min-w-[60px] flex-col items-center gap-1.5 sm:min-w-[76px]"
               >
                 <span className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#e4e2f0] bg-white text-sm font-extrabold text-violet-700 shadow-sm transition-all group-hover:border-violet-400 group-hover:shadow-[0_8px_18px_rgb(109,40,217,0.25)]">
                   {need.n}

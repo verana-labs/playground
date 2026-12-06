@@ -583,7 +583,7 @@ export function Section2() {
             <p className="mt-3 max-w-3xl text-[1.02rem] leading-relaxed text-gray-600">
               {SOLUTION.ecosystemsIntro}
             </p>
-            <div className="reveal-stagger mt-6 grid gap-4 sm:grid-cols-2">
+            <div className="reveal-stagger mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               {ECOSYSTEM_CHOICES.map((e) => {
                 const Icon = e.icon === "landmark" ? Landmark : Award;
                 const chipTone =
@@ -595,7 +595,7 @@ export function Section2() {
                     key={e.name}
                     className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
                   >
-                    <div className="flex items-start justify-between gap-2">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
                       <span
                         className={`flex h-11 w-11 items-center justify-center rounded-xl ${chipTone}`}
                       >
@@ -656,7 +656,7 @@ export function Section2() {
               {ECOSYSTEM_BUILD.intro}
             </p>
             <div className="mx-auto mt-6 max-w-2xl rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-              <div className="flex items-start justify-between gap-2">
+              <div className="flex flex-wrap items-start justify-between gap-2">
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-50 text-violet-700">
                   <Network className="h-5 w-5" />
                 </span>
@@ -732,7 +732,7 @@ export function Section3() {
               <div key={need.id} className="contents">
                 <a
                   href={`#${need.id}`}
-                  className="group flex min-w-[76px] flex-col items-center gap-1.5"
+                  className="group flex min-w-[60px] flex-col items-center gap-1.5 sm:min-w-[76px]"
                 >
                   <span className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#e4e2f0] bg-white text-sm font-extrabold text-violet-700 shadow-sm transition-all group-hover:border-violet-400 group-hover:shadow-[0_8px_18px_rgb(109,40,217,0.25)]">
                     {need.n}

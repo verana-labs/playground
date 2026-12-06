@@ -212,7 +212,7 @@ export function SubStepBlock({
                 <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-50 text-xs font-bold text-violet-700">
                   {ri + 1}
                 </span>
-                <span className="pt-0.5">{r}</span>
+                <span className="min-w-0 pt-0.5 wrap-anywhere">{r}</span>
               </li>
             ))}
           </ol>

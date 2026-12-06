@@ -29,7 +29,7 @@ export function DidBadge({
   };
 
   return (
-    <span className={`inline-flex min-w-0 items-center gap-1 ${className}`}>
+    <span className={`inline-flex min-w-0 max-w-full items-center gap-1 ${className}`}>
       <code className="min-w-0 truncate font-mono" title={did}>
         {shortDid(did)}
       </code>

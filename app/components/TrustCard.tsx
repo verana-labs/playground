@@ -90,7 +90,7 @@ function Tick({ ok }: { ok: boolean }) {
 
 function CredMeta({ cred }: { cred: TrustCardCredential }) {
   return (
-    <div className="text-xs text-gray-500">
+    <div className="text-xs text-gray-500 wrap-anywhere">
       {cred.issuedBy}
       {cred.ecosystem ? <> · {cred.ecosystem}</> : null}
     </div>
@@ -162,7 +162,7 @@ export default function TrustCard({
               {d.service ? (
                 <>
                   <div className="text-sm font-bold text-gray-900">{d.name}</div>
-                  <div className="text-xs text-gray-500">
+                  <div className="text-xs text-gray-500 wrap-anywhere">
                     {d.serviceType ? <>{d.serviceType} · </> : null}
                     {d.service.issuedBy}
                     {d.service.ecosystem ? <> · {d.service.ecosystem}</> : null}
